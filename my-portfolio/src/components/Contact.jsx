@@ -17,25 +17,25 @@ function Contact() {
             </p>
 
             <a
-              href="mailto:your@email.com"
+              href="mailto:skandagowda0@gmail.com"
               className="email-link"
             >
-              your@email.com ↗
+              skandagowda0@gmail.com ↗
             </a>
           </div>
 
           <div className="contact-links">
-            <a href="#" target="_blank" rel="noreferrer">
+            <a href="https://github.com/SKANDAMV27" target="_blank" rel="noreferrer">
               <span>GitHub</span>
               <span>↗</span>
             </a>
 
-            <a href="#" target="_blank" rel="noreferrer">
+            <a href="https://www.linkedin.com/in/skanda-m-v-0a1b0b2a/" target="_blank" rel="noreferrer">
               <span>LinkedIn</span>
               <span>↗</span>
             </a>
 
-            <a href="mailto:your@email.com">
+            <a href="mailto:skandagowda0@gmail.com">
               <span>Email</span>
               <span>↗</span>
             </a>
